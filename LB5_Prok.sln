@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.33530.505
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LB5_Prok", "LB5_Prok\LB5_Prok.csproj", "{966424CA-66B5-4C70-A604-1074ED77A94C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{966424CA-66B5-4C70-A604-1074ED77A94C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{966424CA-66B5-4C70-A604-1074ED77A94C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{966424CA-66B5-4C70-A604-1074ED77A94C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{966424CA-66B5-4C70-A604-1074ED77A94C}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {254C3B14-1014-4746-82F4-4024E788F09C}
+	EndGlobalSection
+EndGlobal
